@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iflow-mcp_ZimengXiong-arduinomcp"
+version = "0.1.0"
+description = "MCP server for Arduino control via serial communication"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+arduinomcp = "rgb_led:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
